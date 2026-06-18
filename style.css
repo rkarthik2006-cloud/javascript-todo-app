@@ -1,0 +1,32 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(200, 198, 135);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.todo{
+    width:500px;
+    min-height: 50vh;
+    background-color: bisque;
+    
+   padding: 20px;
+   margin:20px;
+    justify-content: center;
+    align-items: center;
+    border:2px solid orange
+
+}
+#display{
+    background-color: bisque;
+}
+#btn{
+background-color:  orange;
+}
